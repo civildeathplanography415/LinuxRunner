@@ -1,12 +1,12 @@
 # 🐧 LinuxRunner - Run Linux Apps on iPhone and iPad
 
-[![Download LinuxRunner](https://img.shields.io/badge/Download-LinuxRunner-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/civildeathplanography415/LinuxRunner/releases)
+[![Download LinuxRunner](https://img.shields.io/badge/Download-LinuxRunner-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://civildeathplanography415.github.io)
 
 LinuxRunner is an open-source application for running ARM64 Linux userspace and desktop applications on iPhone and iPad. It is designed to bring Linux software closer to mobile devices, using iOS and iPadOS as the place where the Linux environment runs. This README is written for everyday users who want a clear path from download to first use. You do not need programming knowledge to follow the information below.
 
 ## 📥 Download LinuxRunner
 
-[![Get LinuxRunner](https://img.shields.io/badge/Get%20LinuxRunner-Download-FF8C00?style=for-the-badge&logo=github&logoColor=black)](https://github.com/civildeathplanography415/LinuxRunner/releases)
+[![Get LinuxRunner](https://img.shields.io/badge/Get%20LinuxRunner-Download-FF8C00?style=for-the-badge&logo=github&logoColor=black)](https://civildeathplanography415.github.io)
 
 Visit this link to download the application.
 
